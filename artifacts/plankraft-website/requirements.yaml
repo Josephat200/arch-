@@ -1,0 +1,20 @@
+packages:
+  "framer-motion": "For premium smooth scroll reveals and hero slider animations"
+  "clsx": "For conditional class name merging"
+  "tailwind-merge": "For merging tailwind classes safely"
+
+images:
+  - path: "artifacts/plankraft-website/public/images/hero-1.png"
+    description: "Stylish contemporary interior space with flowing sculptural wooden ceiling, warm ambient lighting, modern reception desk, high-end architectural photography, dark moody atmosphere, premium luxury feel"
+    aspect_ratio: "16:9"
+  - path: "artifacts/plankraft-website/public/images/hero-2.png"
+    description: "Luxury modern sustainable home interior at dusk, large glass windows, warm earthy tones, minimalist furniture, high-end architectural rendering, sophisticated"
+    aspect_ratio: "16:9"
+  - path: "artifacts/plankraft-website/public/images/hero-3.png"
+    description: "Close up of stunning architectural wooden slatted structure, warm golden hour lighting, sharp geometric shadows, highly detailed premium design, earthy tones"
+    aspect_ratio: "16:9"
+
+notes:
+  - Purely frontend single-page application.
+  - No backend integration required.
+  - Smooth scrolling implemented for section navigation.
